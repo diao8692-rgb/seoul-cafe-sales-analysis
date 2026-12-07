@@ -34,7 +34,7 @@ jobs:
           rsync -a --exclude 'main.py' --exclude 'requirements.txt' --exclude 'tools/' --exclude '__pycache__/' dashboard/ _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment
