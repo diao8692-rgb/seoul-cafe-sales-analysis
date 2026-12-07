@@ -223,3 +223,6 @@ __marimo__/
 .streamlit/secrets.toml
 data/
 *.csv
+
+# 대시보드 배포용 데이터는 올림
+!dashboard/data/
